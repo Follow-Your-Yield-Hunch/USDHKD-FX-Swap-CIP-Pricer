@@ -21,4 +21,4 @@ A Python quantitative pricing and valuation framework for **FX Forwards**, **Imp
 ├── FX_Forward_Graph.py        # Multi-tenor CIP forward curve & dual-panel visualization
 ├── fx_mtm_sensitivity.py      # Forward contract MTM valuation & HIBOR/SOFR shock matrix
 ├── fx_synthetic_funding.py    # Implied USD yield & cross-currency basis funding analyzer
-└── fx_swap_curve.png          # Executive yield curve & swap points dashboard
+└── fx_swap_curve.png          # Executive yield curve & swap points dashboard# Financial-Study-Project---2
